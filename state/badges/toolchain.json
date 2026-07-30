@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "label": "neutron clang",
-  "message": "23.0.0git",
+  "message": "24.0.0git",
   "color": "informational",
   "style": "flat-square",
   "namedLogo": "linux"
